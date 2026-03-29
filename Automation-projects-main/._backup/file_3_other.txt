@@ -1,0 +1,29 @@
+2025-10-16 19:27:17,239 -INFO -✅️ path found successfully
+2025-10-16 19:27:17,264 -INFO -Copied text.png -> ./Images_copy
+2025-10-16 19:27:17,272 -INFO -Copied text1.pnG -> ./Images_copy
+2025-10-16 19:27:17,282 -INFO -Copied textt.PNG -> ./Images_copy
+2025-10-16 19:27:17,283 -INFO -
+ 🎯 Summary file total copied: 3
+2025-10-16 19:27:24,251 -INFO -✅️ path found successfully
+2025-10-16 19:27:24,275 -INFO -Copied text.png -> ./Images_copy
+2025-10-16 19:27:24,283 -INFO -Copied text1.pnG -> ./Images_copy
+2025-10-16 19:27:24,291 -INFO -Copied textt.PNG -> ./Images_copy
+2025-10-16 19:27:24,292 -INFO -
+ 🎯 Summary file total copied: 3
+2025-10-16 19:28:02,588 -INFO -✅️ path found successfully
+2025-10-16 19:28:02,611 -INFO -Copied text.png -> ./Images_copy
+2025-10-16 19:28:02,618 -INFO -Copied text1.pnG -> ./Images_copy
+2025-10-16 19:28:02,626 -INFO -Copied textt.PNG -> ./Images_copy
+2025-10-16 19:28:02,664 -INFO -Copied text.py -> ./Images_copy
+2025-10-16 19:28:02,665 -INFO -
+ 🎯 Summary file total copied: 4
+2025-10-16 19:32:55,414 -ERROR -❌️ path: h -> not found, Try again
+2025-10-16 19:32:56,416 -ERROR -❌️ path: j -> not found, Try again
+2025-10-16 19:32:57,599 -ERROR -❌️ path: h -> not found, Try again
+2025-10-16 19:34:21,374 -ERROR -❌️ path: .Download/image_1759464913856.jpeg -> not found, Try again
+2025-10-16 19:34:43,720 -INFO -📄this is './Download/image_1759464913856.jpeg' a file
+2025-10-16 19:34:59,228 -ERROR -❌️ path: .text.png -> not found, Try again
+2025-10-16 19:35:10,635 -INFO -📄this is './text.png' a file
+2025-10-16 19:36:04,301 -INFO -📄this is './text.png' a file
+2025-10-16 19:36:11,992 -ERROR -❌️ path: /tetxt -> not found, Try again
+2025-10-16 19:36:19,319 -ERROR -❌️ path: /text.png -> not found, Try again

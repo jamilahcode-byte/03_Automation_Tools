@@ -1,0 +1,17 @@
+# 📦 requirements.txt — Dependencies
+
+`requirements.txt` lists **all Python packages** needed to run your project.  
+Clients or servers can install all packages with one command:
+
+```text
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+pandas==2.1.1
+openpyxl==3.1.2
+playwright==1.41.1
+Then run:
+Bash
+Copy code
+pip install -r requirements.txt
+playwright install

@@ -1,0 +1,2 @@
+2025-10-15 13:52:13,879 -ERROR -Unexpected error occurred.
+2025-10-15 13:52:25,203 -ERROR -Error: The file not found
